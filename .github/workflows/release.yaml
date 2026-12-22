@@ -30,7 +30,7 @@ jobs:
           fetch-depth: 0
 
       - name: Get version for next release
-        uses: wemogy/get-release-version-action@v4.3.2
+        uses: wemogy/get-release-version-action@v5.0.0
         id: release-version
         if: ${{ github.event.inputs.version == '' }}
         with:
